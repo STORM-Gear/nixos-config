@@ -44,6 +44,8 @@ in {
     };
 
     settings = {
+      display.language = "fr";
+
       model = {
         provider = "openrouter";
         default = "deepseek/deepseek-v4.1-flash-1017";
