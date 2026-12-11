@@ -11,7 +11,7 @@ in {
   '';
 
   systemd.tmpfiles.rules = [
-    "d ${cfg.stateDir}/obot-data 0750 100070 100070 -" ## Postgres user UID inside container
+    "d ${cfg.stateDir}/obot-data 0770 ${cfg.serviceUser} 100070 -" # Also allow postgres user UID inside container
   ];
 
   virtualisation.oci-containers.containers = {
