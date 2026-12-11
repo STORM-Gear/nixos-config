@@ -2,7 +2,7 @@
   description = "STORM Gear server NixOS config";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
 
     hermes-agent = {
       url = "github:NousResearch/hermes-agent/v0.22.5";
